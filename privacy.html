@@ -61,7 +61,7 @@
   <main>
     <article lang="hu">
       <h1>Adatvédelmi tájékoztató</h1>
-      <p class="meta">Hatályos: 2026. november 15.</p>
+      <p class="meta">Hatályos: 2026. november 15. (frissítve: naptár- és névjegykezelés)</p>
 
       <div class="summary">
         <p>A FlowMail a te számítógépeden futó levelezőprogram. A fejlesztő nem üzemeltet szervert, és semmilyen adatot nem kap meg rólad vagy a leveleidről. A program kizárólag a te géped és a levelezőszolgáltatód (például a Google vagy a munkahelyi levelezőszerver) között továbbít adatot.</p>
@@ -71,8 +71,8 @@
       <p>Amikor egy Google-fiókot hozzáadsz, a Google bejelentkező oldalán engedélyt adsz a következőkre:</p>
       <ul>
         <li><strong>Gmail</strong> (<code>gmail.modify</code>): levelek és címkék olvasása, levelek olvasottnak jelölése, áthelyezése a Kukába, valamint levélküldés a nevedben, amikor te elküldesz egy levelet.</li>
-        <li><strong>Google Naptár</strong> (<code>calendar</code>): naptáraid és eseményeid megjelenítése.</li>
-        <li><strong>Google Névjegyek</strong> (<code>contacts.readonly</code>): névjegyeid olvasása a címzettek automatikus kiegészítéséhez és a névjegylistához.</li>
+        <li><strong>Google Naptár</strong> (<code>calendar</code>): naptáraid és eseményeid megjelenítése, valamint az általad kért események létrehozása, módosítása és törlése.</li>
+        <li><strong>Google Névjegyek</strong> (<code>contacts</code>): névjegyeid megjelenítése, a címzettek automatikus kiegészítése, valamint az általad kért névjegyek létrehozása, módosítása és törlése.</li>
       </ul>
       <p>Exchange-, IMAP- és CalDAV-fiókoknál a program a megadott szerverhez kapcsolódik a megadott felhasználónévvel és jelszóval, ugyanilyen célból.</p>
 
@@ -82,6 +82,7 @@
       <h2>Mit tárol és hol?</h2>
       <ul>
         <li><strong>Leveleket, eseményeket, névjegyeket nem tárol tartósan.</strong> Ezeket a program megjelenítéskor tölti le a szolgáltatótól. Nagyon nagy levelek megjelenítéséhez átmeneti fájlt használhat a rendszer ideiglenes mappájában.</li>
+        <li><strong>Helyi címjegyzék:</strong> az ide felvett névjegyek a beállítások mappájában, a számítógépeden vannak.</li>
         <li><strong>Beállítások:</strong> a fiókok listája (megjelenő név, e-mail cím, szervercímek), az aláírások, a kedvenc mappák és a megjelenési beállítások a számítógéped beállítások mappájában vannak.</li>
         <li><strong>Jelszavak és bejelentkezési tokenek:</strong> az operációs rendszer kulcstartójában (Windowson a Hitelesítőadat-kezelőben, Linuxon a GNOME Keyringben vagy a KWalletben), nem sima fájlban.</li>
       </ul>
@@ -110,7 +111,7 @@
 
     <article id="en" lang="en">
       <h1>Privacy policy</h1>
-      <p class="meta">Effective: 15 November 2026</p>
+      <p class="meta">Effective: 15 November 2026 (updated: calendar and contact management)</p>
 
       <div class="summary">
         <p>FlowMail is an email client that runs on your own computer. The developer operates no servers and receives no data about you or your email. The app only exchanges data between your computer and your email providers (for example Google or your company mail server).</p>
@@ -120,8 +121,8 @@
       <p>When you add a Google account, you grant the following permissions on Google’s sign-in page:</p>
       <ul>
         <li><strong>Gmail</strong> (<code>gmail.modify</code>): read messages and labels, mark messages as read, move them to Trash, and send email on your behalf when you send a message.</li>
-        <li><strong>Google Calendar</strong> (<code>calendar</code>): display your calendars and events.</li>
-        <li><strong>Google Contacts</strong> (<code>contacts.readonly</code>): read your contacts for recipient autocomplete and the contact list.</li>
+        <li><strong>Google Calendar</strong> (<code>calendar</code>): display your calendars and events, and create, edit or delete events when you ask it to.</li>
+        <li><strong>Google Contacts</strong> (<code>contacts</code>): display your contacts, autocomplete recipients, and create, edit or delete contacts when you ask it to.</li>
       </ul>
       <p>For Exchange, IMAP and CalDAV accounts, the app connects to the server you specify, with the username and password you provide, for the same purposes.</p>
 
@@ -131,6 +132,7 @@
       <h2>What is stored, and where?</h2>
       <ul>
         <li><strong>Messages, events and contacts are not stored permanently.</strong> The app downloads them from your provider when it displays them. To display very large messages it may use a temporary file in the system’s temporary folder.</li>
+        <li><strong>Local address book:</strong> contacts you add there are stored in the settings folder on your computer.</li>
         <li><strong>Settings:</strong> the list of accounts (display name, email address, server addresses), signatures, favourite folders and appearance settings are kept in your computer’s settings folder.</li>
         <li><strong>Passwords and sign-in tokens:</strong> kept in your operating system’s keyring (Windows Credential Manager, GNOME Keyring or KWallet on Linux), not in plain files.</li>
       </ul>
